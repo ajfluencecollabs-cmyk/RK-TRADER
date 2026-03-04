@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EK TRADERS | Official</title>
+    
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID_HERE'); 
+    fbq('track', 'PageView');
+    </script>
+    <style>
+        body {
+            margin: 0;
+            background: #050505;
+            color: #ffffff;
+            font-family: 'Inter', -apple-system, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #111, #080808);
+            padding: 40px;
+            border-radius: 30px;
+            border: 1px solid #222;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            width: 320px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #FFD700;
+            margin-bottom: 20px;
+            object-fit: cover;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 10px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .cta {
+            position: relative;
+            display: inline-block;
+            margin-top: 30px;
+            padding: 20px 45px;
+            font-size: 18px;
+            font-weight: 800;
+            color: #000;
+            background: #FFD700;
+            border-radius: 50px;
+            text-decoration: none;
+            overflow: hidden;
+            transition: transform 0.2s;
+            animation: pulse 2s infinite;
+        }
+
+        /* Shine Effect */
+        .cta::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 20%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.6);
+            transform: rotate(30deg);
+            transition: none;
+            animation: shine 2.5s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -60%; }
+            20% { left: 120%; }
+            100% { left: 120%; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.4); }
+            70% { transform: scale(1.03); box-shadow: 0 0 20px 10px rgba(255, 215, 0, 0); }
+            100% { transform: scale(1); }
+        }
+
+        .cta:active { transform: scale(0.95); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://i.ibb.co/spCfpKqz/image.jpg" alt="EK TRADERS" class="profile-img">
+        <h1>EK TRADERS</h1>
+        <p style="color: #888;">Official Trading Community</p>
+        
+        <a href="https://t.me/+eRFzfx0uSWw2MzA1" class="cta" id="subBtn">
+            JOIN NOW
+        </a>
+    </div>
+
+    <script>
+        document.getElementById('subBtn').addEventListener('click', function() {
+            fbq('track', 'Subscribe');
+        });
+    </script>
+
+</body>
+</html>
